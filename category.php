@@ -63,8 +63,7 @@
 
     $sql = "SELECT * FROM PRODUCTS WHERE CATEGORY_ID = :category_id";
     $stmt = $pdo->prepare($sql);
-    $stmt->bindParam('category_id', $id);
-    
+    $stmt->bindParam('category_id', $id);   
     $stmt->execute();
     $products = $stmt->fetchAll();
     ?>

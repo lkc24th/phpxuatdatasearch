@@ -58,10 +58,10 @@
     </section>
 
     <?php
-    $sql = "SELECT * FROM PRODUCTS";
-    $stmt = $pdo->prepare($sql);
-    $stmt->execute();
-    $products = $stmt->fetchAll();
+        $sql = "SELECT * FROM PRODUCTS";//lấy dữ liệu trong bảng mình để đưa lên trình duyệt
+        $stmt = $pdo->prepare($sql);
+        $stmt->execute();
+        $products = $stmt->fetchAll();
     ?>
     <section id="product1" class="section-p1">
         <h2>Featured Products</h2>

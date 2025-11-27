@@ -1027,7 +1027,7 @@ footer a:hover {
   min-width: 180px;
   box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
   z-index: 1000;
-  top: 100%;
+  top: 80%;
   left: 0;
   border-radius: 5px;
   padding: 10px 0;
@@ -1066,7 +1066,12 @@ footer a:hover {
 
 /* Tùy chỉnh mũi tên xuống (nếu muốn đẹp hơn) */
 #navbar .dropdown > a::after {
-  content: " ▼";
+  content: "▼";
   font-size: 10px;
   margin-left: 5px;
+}
+
+.form-search{
+    display: flex;
+    gap: 10px;
 }
